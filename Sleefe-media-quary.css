@@ -1,0 +1,397 @@
+/* LARGE DESKTOPS */
+@media (min-width: 1200px) {
+
+    .container,
+    .content-container,
+    .feature-container,
+    .sos-container,
+    .battery-container,
+    .charging-container,
+    .clip-container {
+        max-width: 1140px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+/* LAPTOPS & SMALL DESKTOPS (1024px - 1199px) */
+@media (max-width: 1199px) {
+
+    .container,
+    .content-container,
+    .feature-container,
+    .sos-container,
+    .battery-container,
+    .charging-container {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+
+    .hero-title {
+        font-size: 6rem;
+    }
+
+    .section-title,
+    .feature-title,
+    .sos-title,
+    .battery-title,
+    .main-title {
+        font-size: 42px;
+    }
+
+    .cases-grid {
+        gap: 15px;
+    }
+}
+
+/* TABLETS (768px - 1023px) */
+@media (max-width: 1023px) {
+    .nav-links {
+        display: none;
+    }
+
+    .hero-title {
+        font-size: 5rem;
+    }
+
+    .awards-container {
+        right: 20px;
+    }
+
+    .feature-title {
+        font-size: 48px;
+    }
+
+    .feature-desc {
+        font-size: 20px;
+    }
+
+    .feature-img {
+        max-width: 400px;
+    }
+
+    .container {
+        gap: 40px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .clip-title {
+        font-size: 32px;
+    }
+
+    .clip-desc {
+        font-size: 13px;
+    }
+
+    .text-left {
+        left: 5%;
+    }
+
+    .text-right {
+        right: 5%;
+    }
+
+    .container {
+        padding: 0 20px;
+    }
+
+    .section-title {
+        font-size: 36px;
+    }
+
+    .device-img {
+        max-width: 400px;
+    }
+
+    .cases-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .main-title {
+        font-size: 42px;
+    }
+
+    .cards-wrapper {
+        flex-wrap: wrap;
+    }
+
+    .monitor-card {
+        flex: 1 1 45%;
+    }
+}
+
+/* MOBILE DEVICES (Max-width: 767px) */
+@media (max-width: 767px) {
+
+    .feature-section,
+    .av-section,
+    .clip-section,
+    .charging-section,
+    .use-cases-section,
+    .monitoring-section,
+    .sos-section,
+    .battery-section {
+        padding: 60px 20px;
+        min-height: auto;
+        height: auto;
+    }
+
+    .hero-title {
+        font-size: 3.5rem;
+    }
+
+    .awards-container {
+        top: auto;
+        bottom: 20px;
+        right: 50%;
+        transform: translateX(50%);
+    }
+
+    .hero-section {
+        background-position: center top;
+    }
+
+    .content-overlay {
+        padding-top: 80px;
+    }
+
+    .hero-desc {
+        padding: 0 20px;
+    }
+
+    .award-badge {
+        width: 80px;
+        top: 80px;
+    }
+
+    .product-video {
+        object-position: center;
+    }
+
+    .feature-container {
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .text-content {
+        padding-left: 0;
+        order: 1;
+    }
+
+    .image-content {
+        order: 2;
+    }
+
+    .feature-img {
+        max-width: 90%;
+    }
+
+    .feature-title {
+        font-size: 36px;
+    }
+
+    .feature-desc {
+        font-size: 18px;
+    }
+
+    .container {
+        gap: 40px;
+    }
+
+    .text-row {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .heading-col,
+    .desc-col {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .section-desc {
+        text-align: center;
+    }
+
+    .feature-img {
+        max-width: 300px;
+    }
+
+    .clip-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .text-left,
+    .text-right {
+        position: relative;
+        bottom: auto;
+        left: auto;
+        right: auto;
+        text-align: center;
+        max-width: 100%;
+        margin-bottom: 0;
+    }
+
+    .image-center {
+        order: 1;
+        margin-bottom: 20px;
+    }
+
+    .text-right {
+        order: 2;
+        margin-bottom: 20px;
+    }
+
+    .text-left {
+        order: 3;
+    }
+
+    .clip-img {
+        opacity: 1;
+        max-width: 300px;
+    }
+
+    .container {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .image-wrapper {
+        justify-content: center;
+        padding-left: 0;
+    }
+
+    .device-img {
+        max-width: 300px;
+    }
+
+    .content-wrapper {
+        flex-direction: column;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .text-block {
+        text-align: center;
+        margin-right: 0;
+        margin-bottom: 30px;
+    }
+
+    .cable-wrapper {
+        position: relative;
+        right: auto;
+        top: auto;
+        transform: none;
+        width: 200px;
+    }
+
+    .cable-img {
+        transform: rotate(90deg);
+    }
+
+    .section-title {
+        font-size: 32px;
+        color: #ffffff;
+    }
+
+    .cases-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .use-card {
+        min-height: auto;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+        padding: 0 20px;
+    }
+
+    .footer-left {
+        align-items: center;
+    }
+
+    .text-overlay {
+        top: 35%;
+    }
+
+    .section-title {
+        font-size: 32px;
+        margin-bottom: 10px;
+    }
+
+    .section-desc {
+        font-size: 15px;
+        max-width: 300px;
+    }
+
+    .monitoring-section {
+        background-position: top center;
+    }
+
+    .main-title {
+        font-size: 36px;
+        margin-bottom: 30px;
+    }
+
+    .cards-wrapper {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .monitor-card {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .footer-bar {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .footer-left {
+        align-items: center;
+    }
+}
+
+/* SMALL MOBILE (Max-width: 480px) */
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .section-title,
+    .feature-title,
+    .main-title,
+    .sos-title,
+    .battery-title {
+        font-size: 28px;
+    }
+
+    .feature-desc,
+    .section-desc,
+    .sos-desc,
+    .battery-desc {
+        font-size: 14px;
+    }
+
+    .award-badge {
+        width: 60px;
+    }
+}
